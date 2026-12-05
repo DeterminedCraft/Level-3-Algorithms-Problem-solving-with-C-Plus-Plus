@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="44 - Remove All Punctuations from String/44 - Remove All Punctuations from String.vcxproj" />
+</Solution>
